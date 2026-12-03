@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — SoundPilot</title>
-<meta name="description" content="SoundPilot privacy policy. Your profiles and settings stay on your phone, apart from Android's backup to your own Google account; the app itself sends only crash reports, with no text you typed or named, no account and no identity beyond a random installation ID.">
+<meta name="description" content="SoundPilot privacy policy. Your profiles and settings stay on your phone, apart from Android's backup to your own Google account; the app itself sends only crash reports, with no profile or device names, no text you typed, no account and no identity beyond a random installation ID.">
 <style>
   :root {
     --bg: #ffffff; --fg: #14181f; --muted: #5a6472;
@@ -66,8 +66,7 @@
 
 <h2 id="crash-reports">Crash reports</h2>
 <p>When SoundPilot crashes, or stops responding, or hits an unexpected error in the background, it sends a report to <strong>Sentry</strong>, a crash-reporting service, in its <strong>EU data region</strong>. Sentry processes reports only on our behalf, as our data processor.</p>
-<p>Apart from SoundPilot's own reports, Google Play gives us the crash reports that Android sends Google for people who share usage and diagnostics with Google. These can include the error's message. We read them to fix crashes, as we read SoundPilot's own. Google collects them under its own terms.</p>
-<p>A report contains:</p>
+<p>A SoundPilot report contains:</p>
 <ul>
   <li>the kind of error and where in SoundPilot's code it happened (the class, method and line);</li>
   <li>for an error in the background, which part of SoundPilot was running (for example, the Bluetooth trigger or the home-screen widget);</li>
@@ -77,23 +76,24 @@
   <li>from SoundPilot 0.5, the error's message, but only when Android or SoundPilot wrote it about SoundPilot's own code: for example, Android's note that it would not open a settings page for SoundPilot, naming that page and the permission it asked for, or that the app stopped responding;</li>
   <li>a random installation ID, created when SoundPilot was installed, which lets us tell one phone's repeated crash from many phones' single crashes. It is not your Google account, your phone number, or any hardware identifier, and it changes if you reinstall.</li>
 </ul>
-<p>A report never contains:</p>
+<p>A SoundPilot report never contains:</p>
 <ul>
   <li><strong>any other error message</strong> — the app removes it before sending, because that is where things like a profile name or a Bluetooth device's name or address could otherwise appear. When an error passed through the phone's Bluetooth or companion-device code, or SoundPilot's own code for your connected devices, the app removes every message in the report;</li>
   <li>your profiles, rules, or the names or addresses of your Bluetooth devices;</li>
   <li>anything from your calendar, including the start and end times of your events;</li>
-  <li>your IP address (Sentry receives it with the connection, as any server does, but does not store it or work out a location from it), your location or time zone, which app store installed SoundPilot, or anything about other apps;</li>
+  <li>your IP address (Sentry receives it with the connection, as any server does, but does not store it or work out a location from it), your location or time zone, which app store installed SoundPilot, or anything about the other apps you use, beyond the settings page named above;</li>
   <li>the phone's battery, network or storage state;</li>
   <li>screenshots, screen contents, or a trail of what you did before the crash;</li>
   <li>any record of the app running normally — nothing is sent unless something went wrong.</li>
 </ul>
 <p>Reports are kept for <strong>30 days</strong> and then deleted. Encryption in transit (HTTPS) protects every report on its way to Sentry. Debug builds of SoundPilot, the ones used while it is being written, send nothing at all.</p>
+<p>Apart from SoundPilot's own reports, Google Play gives us the crash reports that Android sends Google for people who share usage and diagnostics with Google. These can include the error's message. We read them to fix crashes, as we read SoundPilot's own. Google collects them under its own terms.</p>
 
 <h2 id="feedback">If you write to us</h2>
 <p>The app's <em>Send feedback</em> option does not send anything itself. It opens a draft email to <a href="mailto:feedback@soundpilot.dev">feedback@soundpilot.dev</a> in your own mail app, with four lines filled in under your message: the SoundPilot version, the Android version, the phone's maker and model, and which of SoundPilot's permissions are missing. From SoundPilot 0.4 there is a fifth: when Android last stopped SoundPilot (the date and time, with your phone's offset from UTC) and the reason Android gave for it, in Android's own terms (for example, low memory, or that you stopped the app), with SoundPilot's own reading of how it was stopped (for example, swiped away from recent apps). On Android 10 and older, which keep no such record, the line says so. You can read and change every line, and nothing goes anywhere unless you send it yourself, from your own mail app. When you do, we receive what any email brings: your email address, your message and those lines. We keep it in our mailbox like any other email, and use it only to answer you and to fix what you reported. Reply in the same conversation, or write to <a href="mailto:privacy@soundpilot.dev">privacy@soundpilot.dev</a>, and we will delete it.</p>
 
 <h2>What the app stores, and where</h2>
-<p>SoundPilot saves the sound profiles and trigger rules you create — volume levels, ringer and Do Not Disturb settings, and which Bluetooth device a rule is attached to. It also keeps a History list of what it applied and when, and a short record of any error it caught in the background (the kind of error and its message, at most 200 characters), which you can see in the app under <em>Errors SoundPilot caught in the background</em>. That record stays on the phone: a crash report about the same error carries its kind, and its message only when it is one of the kinds described under Crash reports. All of it is written to the app's private storage on your phone, where no other app can read it.</p>
+<p>SoundPilot saves the sound profiles and trigger rules you create — volume levels, ringer and Do Not Disturb settings, and which Bluetooth device a rule is attached to. It also keeps a History list of what it applied and when, and a short record of any error it caught in the background (the kind of error and its message, at most 200 characters), which you can see in the app under <em>Errors SoundPilot caught in the background</em>. That record stays on the phone: a crash report about the same error carries its kind, and its message only when Android or SoundPilot wrote it about SoundPilot's own code, as described under Crash reports. All of it is written to the app's private storage on your phone, where no other app can read it.</p>
 <p>From SoundPilot 0.4, if you create a calendar rule, the app also keeps the start and end times of calendar events: the event under way, until it ends, and, in History, each event the rule saw begin or end (whether or not that changed your sound) and each event that passed while SoundPilot could not act. Back-to-back events are kept as one. It keeps times only — never an event's title, place, guests or notes, because it never reads them (see the calendar permission below). History holds at most 200 entries; the oldest drop off as new ones arrive.</p>
 <p>Two things that belong to crash reporting are kept there as well. A crash report that cannot be sent straight away, for example because the phone has no connection, waits in the app's private storage until it can be sent. The random installation ID described above is stored there too. Neither is part of Android's backup.</p>
 <p>Clearing the app's data from Android's app settings erases it at any time. Uninstalling SoundPilot removes the copy on your phone — but if Android backup is on, a copy may remain in your Google account, and reinstalling can restore it. That is the one qualification to "it stays on your device", and it is explained next.</p>
