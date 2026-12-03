@@ -86,6 +86,7 @@
   <li>screenshots, screen contents, or a trail of what you did before the crash;</li>
   <li>any record of the app running normally — nothing is sent unless something went wrong.</li>
 </ul>
+<p>From SoundPilot 0.5, SoundPilot also reports two problems it handles without crashing, each at most once per app version on a phone: when Android would not open a settings screen SoundPilot asked for (which screen, and Android's note about it), and when your saved profiles could not be read and had to be reset (what kind of damage, and where in the file, by the name of the setting, never what it held). These reports carry the same description of the phone as a crash report, and nothing you typed, named or connected.</p>
 <p>Reports are kept for <strong>30 days</strong> and then deleted. Encryption in transit (HTTPS) protects every report on its way to Sentry. Debug builds of SoundPilot, the ones used while it is being written, send nothing at all.</p>
 <p>Apart from SoundPilot's own reports, Google Play gives us the crash reports that Android sends Google for people who share usage and diagnostics with Google. These can include the error's message. We read them to fix crashes, as we read SoundPilot's own. Google collects them under its own terms.</p>
 
