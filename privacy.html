@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — SoundPilot</title>
-<meta name="description" content="SoundPilot privacy policy. Your profiles and settings stay on your phone, apart from Android's backup to your own Google account; the app itself sends only crash reports, with no message, no account and no identity beyond a random installation ID.">
+<meta name="description" content="SoundPilot privacy policy. Your profiles and settings stay on your phone, apart from Android's backup to your own Google account; the app itself sends only crash reports, with no message, no account and no identity beyond a random installation ID, plus anonymous usage data if you turn it on in Settings.">
 <style>
   :root {
     --bg: #ffffff; --fg: #14181f; --muted: #5a6472;
@@ -58,11 +58,12 @@
 
 <div class="lede">
   <p><strong>Your profiles and settings stay on your phone. The app itself sends only crash reports</strong> — what part of the app failed, on what kind of phone — so that a crash we never saw can still be fixed. A report carries no message text, no profile or device names, no account, and no identity beyond a random installation ID. <a href="#crash-reports">What a crash report contains</a>.</p>
+  <p style="margin-top:.75rem">From SoundPilot 0.5 there is one more thing it can send, <strong>only if you turn it on</strong> in Settings: anonymous usage data, which says which features are used, such as which kind of trigger applied a profile. It never carries a profile or device name or anything you typed, and nothing is sent before you turn it on. <a href="#usage-data">What usage data contains</a>.</p>
   <p style="margin-top:.75rem">One more copy can leave the phone, and we never receive it: if you have Android backup switched on, the system copies your profiles, rules, History and the Bluetooth devices you chose into <em>your own</em> Google account. From SoundPilot 0.4 that copy also holds the start and end times of the calendar events the app recorded, if you use a calendar rule. We have no access to it and cannot read it. <a href="#backup">How that works</a>.</p>
 </div>
 
 <h2>What we collect</h2>
-<p>The app itself sends only crash reports, described below. SoundPilot has no accounts, no sign-in and no advertising.</p>
+<p>The app itself sends only crash reports, plus anonymous usage data if you turn it on, both described below. SoundPilot has no accounts, no sign-in and no advertising.</p>
 
 <h2 id="crash-reports">Crash reports</h2>
 <p>When SoundPilot crashes, or stops responding, or hits an unexpected error in the background, it sends a report to <strong>Sentry</strong>, a crash-reporting service, in its <strong>EU data region</strong>. Sentry processes reports only on our behalf, as our data processor.</p>
@@ -87,12 +88,27 @@
 </ul>
 <p>Reports are kept for <strong>30 days</strong> and then deleted. Encryption in transit (HTTPS) protects every report on its way to Sentry. Debug builds of SoundPilot, the ones used while it is being written, send nothing at all.</p>
 
+<h2 id="usage-data">Anonymous usage data, if you turn it on</h2>
+<p>From SoundPilot 0.5, Settings has a switch, <em>Share anonymous usage data</em>. It is <strong>off</strong> until you turn it on, and the app asks for nothing on its own. While it is off, the app sends no usage data at all, not even that it was opened. A new installation, or one restored from a backup or moved to a new phone, starts with it off again.</p>
+<p>When you turn it on, SoundPilot sends a short, fixed list of events to <strong>PostHog</strong>, an analytics service, in its <strong>EU data region</strong>. PostHog processes them only on our behalf, as our data processor. We use them to see which features are used and whether they work, so we know what to fix and what to build next. The list:</p>
+<ul>
+  <li>a profile was applied: what applied it (a Bluetooth, schedule or calendar rule, or your tap in the app, the Quick Settings tile, the widget or the floating overlay), whether it landed fully, partly or was refused, and whether it is one of the profiles SoundPilot started with or one you made;</li>
+  <li>you created a profile, with roughly how many you now have (1–3, 4–5, 6–7, 8–10 or 11 and more), or a rule, with its kind;</li>
+  <li>the floating overlay came on screen, or you picked a different overlay style, with which style;</li>
+  <li>the app asked Google Play to show its rating card;</li>
+  <li>the app was installed or updated, opened, or sent to the background.</li>
+</ul>
+<p>Each event also carries the SoundPilot version, a description of the phone (maker and model, Android version, screen size, its language but not its region, and whether it is on Wi-Fi or mobile data), and a random ID created on your phone the first time usage data is sent. That ID is not your Google account, your phone number or any hardware identifier, and it is not linked to the crash reports' ID.</p>
+<p>Usage data never contains your profile names, your rules' settings, the names or addresses of your Bluetooth devices, anything from your calendar, or anything you typed. It does not contain your time zone, your mobile carrier or which app store installed SoundPilot. PostHog does not store your IP address and works out no location from it, and no profile of you as a person is built: every event stands on its own.</p>
+<p>Turning the switch off stops sending at once, and deletes any events still waiting on the phone to be sent. Events already sent stay with PostHog until they are deleted (see <a href="#your-rights">Your rights</a>). Debug builds of SoundPilot send no usage data at all, switch or not. <!-- DRAFT (soundpilot#402): PostHog's retention period for the project goes here once the #722 sitting confirms it. --></p>
+
 <h2 id="feedback">If you write to us</h2>
 <p>The app's <em>Send feedback</em> option does not send anything itself. It opens a draft email to <a href="mailto:feedback@soundpilot.dev">feedback@soundpilot.dev</a> in your own mail app, with four lines filled in under your message: the SoundPilot version, the Android version, the phone's maker and model, and which of SoundPilot's permissions are missing. From SoundPilot 0.4 there is a fifth: when Android last stopped SoundPilot (the date and time, with your phone's offset from UTC) and the reason Android gave for it, in Android's own terms (for example, low memory, or that you stopped the app), with SoundPilot's own reading of how it was stopped (for example, swiped away from recent apps). On Android 10 and older, which keep no such record, the line says so. You can read and change every line, and nothing goes anywhere unless you send it yourself, from your own mail app. When you do, we receive what any email brings: your email address, your message and those lines. We keep it in our mailbox like any other email, and use it only to answer you and to fix what you reported. Reply in the same conversation, or write to <a href="mailto:privacy@soundpilot.dev">privacy@soundpilot.dev</a>, and we will delete it.</p>
 
 <h2>What the app stores, and where</h2>
 <p>SoundPilot saves the sound profiles and trigger rules you create — volume levels, ringer and Do Not Disturb settings, and which Bluetooth device a rule is attached to. It also keeps a History list of what it applied and when, and a short record of any error it caught in the background (the kind of error and its message, at most 200 characters), which you can see in the app under <em>Errors SoundPilot caught in the background</em>. That record stays on the phone: a crash report about the same error carries its kind, never its message. All of it is written to the app's private storage on your phone, where no other app can read it.</p>
 <p>From SoundPilot 0.4, if you create a calendar rule, the app also keeps the start and end times of calendar events: the event under way, until it ends, and, in History, each event the rule saw begin or end (whether or not that changed your sound) and each event that passed while SoundPilot could not act. Back-to-back events are kept as one. It keeps times only — never an event's title, place, guests or notes, because it never reads them (see the calendar permission below). History holds at most 200 entries; the oldest drop off as new ones arrive.</p>
+<p>From SoundPilot 0.5 the app also keeps your answer to the usage-data switch, and any usage events waiting to be sent, in the same private storage. Neither is part of Android's backup, which is why a restored installation starts with the switch off.</p>
 <p>Two things that belong to crash reporting are kept there as well. A crash report that cannot be sent straight away, for example because the phone has no connection, waits in the app's private storage until it can be sent. The random installation ID described above is stored there too. Neither is part of Android's backup.</p>
 <p>Clearing the app's data from Android's app settings erases it at any time. Uninstalling SoundPilot removes the copy on your phone — but if Android backup is on, a copy may remain in your Google account, and reinstalling can restore it. That is the one qualification to "it stays on your device", and it is explained next.</p>
 
@@ -198,15 +214,16 @@
 <p>Where it does ask, Google Play may answer with an age range. SoundPilot never sends that answer anywhere, and uses it for one thing: if the range shows you are under 18, SoundPilot stops sending crash reports, and the optional usage statistics stay off. The app keeps only that yes-or-no answer, the app version it was asked under and, if Google Play did not answer, how many times it tried; never the age range itself. They are kept in the app's private storage, which Android's backup does not copy, and a crash report never carries the yes-or-no answer. SoundPilot shows no message about it and limits nothing in the app. A crash in the first moments after installing, before the app has asked, can still be reported.</p>
 
 <h2>Sharing</h2>
-<p>We do not sell or share data. Crash reports go to one service, Sentry, which stores them for us in its EU region and processes them only on our behalf. To run its service, Sentry relies on sub-processors of its own, listed at <a href="https://sentry.io/legal/subprocessors/">sentry.io/legal/subprocessors</a>. No advertising network receives anything from SoundPilot. The Android backup described above is not a sharing arrangement of ours — it is a transfer between you and Google, using your own account, which you can switch off.</p>
+<p>We do not sell or share data. Crash reports go to one service, Sentry, which stores them for us in its EU region and processes them only on our behalf. To run its service, Sentry relies on sub-processors of its own, listed at <a href="https://sentry.io/legal/subprocessors/">sentry.io/legal/subprocessors</a>. If you turn on usage data, it goes to one service, PostHog, which stores it for us in its EU region and processes it only on our behalf, with sub-processors of its own listed at <a href="https://posthog.com/subprocessors">posthog.com/subprocessors</a>. No advertising network receives anything from SoundPilot. The Android backup described above is not a sharing arrangement of ours — it is a transfer between you and Google, using your own account, which you can switch off.</p>
 
 <h2>Children</h2>
-<p>SoundPilot is a general-purpose utility and is not aimed at children. The only thing the app sends is a crash report, and it contains nothing that identifies who was using the phone. Where Google Play's age signal says the user is under 18, the app stops sending crash reports (see <a href="#age-signals">Age signals</a>).</p>
+<p>SoundPilot is a general-purpose utility and is not aimed at children. The app sends crash reports and, only if it is turned on, anonymous usage data, and neither contains anything that identifies who was using the phone. Where Google Play's age signal says the user is under 18, the app stops sending crash reports, and the usage-data switch is not offered, so no usage data is sent either (see <a href="#age-signals">Age signals</a>).</p>
 
 <h2 id="your-rights">Your rights</h2>
 <p>Regulations such as the GDPR give you rights to access, correct, export, and delete personal data held about you.</p>
 <p>Crash reports carry no name, account or contact detail, so we cannot find which reports came from your phone. Every report is deleted after 30 days in any case.</p>
 <p>If you would like yours deleted sooner, write to <a href="mailto:privacy@soundpilot.dev">privacy@soundpilot.dev</a> with your phone's maker and model, the SoundPilot version (shown in SoundPilot under <em>About</em>), and roughly when you used it. We will delete every group of crash reports that holds a report from that model and version in that time, and write back when it is done. Sentry deletes a group of reports of the same error as a whole, not one report at a time, so this also removes reports of that error from other phones.</p>
+<p>Usage data carries no name, account or contact detail either. To stop it, turn the switch off. To have what was already sent deleted, write to <a href="mailto:privacy@soundpilot.dev">privacy@soundpilot.dev</a> with the same three things, your phone's maker and model, the SoundPilot version and roughly when, and we will delete the usage events that match them. <!-- DRAFT (soundpilot#402): confirm in the #722 sitting that PostHog can delete by that filter before this ships. --></p>
 <p>The data SoundPilot creates — your profiles, rules and History — lives on your own device and, if you have Android backup on, in your own Google account, and is entirely under your control in both places.</p>
 
 <h2>Changes to this policy</h2>
