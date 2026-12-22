@@ -217,7 +217,7 @@
 
 <h2>One more thing the app checks</h2>
 <p>Some manufacturers shut background apps down aggressively, which would stop your profiles from being applied. So that the setup screens can send you straight to the right settings page, SoundPilot checks whether certain manufacturer settings apps are present — the battery and auto-start managers from Samsung, Xiaomi, Huawei, Honor, OPPO, OnePlus, vivo and Transsion.</p>
-<p>This is a fixed list, written into the app's manifest and visible to anyone who inspects it. SoundPilot can check only for those specific apps — it cannot see the rest of what you have installed — and the answer is used on the spot to decide whether to show a button. Nothing is recorded, and nothing is sent.</p>
+<p>This is a fixed list, written into the app's manifest and visible to anyone who inspects it. SoundPilot can check only for those specific apps — it cannot see the rest of what you have installed — and the answer is used on the spot to decide whether to show a button. The check itself stays on your phone. If you tap the button and Android refuses to open the settings page, the error report can name the page.</p>
 
 <h2 id="age-signals">Age signals, where a law requires them</h2>
 <p>From SoundPilot 0.5, the app asks Google Play whether age sharing is required. Only if Play says it is required does SoundPilot request access to an age range.</p>
