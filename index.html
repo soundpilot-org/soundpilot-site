@@ -37,14 +37,17 @@
   }
   .wrap { max-width: 44rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
   a { color: var(--accent); }
+  header a, .play-link {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 48px; min-height: 48px;
+  }
   .play-link {
-    display: inline-block; padding: .65rem 1.15rem; border-radius: .4rem;
+    padding: .65rem 1.15rem; border-radius: .4rem;
     background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none;
   }
   .play-link:hover { text-decoration: underline; }
   .play-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .5rem; }
-  header a { padding: .5rem 0; }
   h1 { font-size: 2.3rem; line-height: 1.15; margin: 0; letter-spacing: -.02em; }
   .tag { color: var(--muted); font-size: 1.1rem; margin: 0 0 2.75rem; }
   h2 { font-size: 1.15rem; margin: 2.75rem 0 .6rem; letter-spacing: -.005em; }
