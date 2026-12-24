@@ -24,6 +24,12 @@
   }
   .wrap { max-width: 44rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
   a { color: var(--accent); }
+  .play-link {
+    display: inline-block; padding: .65rem 1.15rem; border-radius: .4rem;
+    background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none;
+  }
+  .play-link:hover { text-decoration: underline; }
+  .play-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 .5rem; letter-spacing: -.02em; }
   .tag { color: var(--muted); font-size: 1.1rem; margin: 0 0 2.75rem; }
   h2 { font-size: 1.15rem; margin: 2.75rem 0 .6rem; letter-spacing: -.005em; }
@@ -40,13 +46,16 @@
 
 <p>Set up a sound profile once — volume levels, ringer mode, Do&nbsp;Not&nbsp;Disturb — then attach it to a Bluetooth device. When your car stereo or headphones connect, SoundPilot applies the profile. When they disconnect, it can switch back to the profile you had before.</p>
 
+<p><a class="play-link" href="https://play.google.com/store/apps/details?id=dev.soundpilot">Get it on Google Play</a></p>
+
 <h2>What it does</h2>
 <ul>
-  <li>Named sound profiles covering media, ring, notification and alarm volumes, ringer mode and Do&nbsp;Not&nbsp;Disturb. A profile can also leave any of them as the phone has it.</li>
+  <li>Named sound profiles covering media, ring, notification and alarm volumes, ringer mode and Do&nbsp;Not&nbsp;Disturb. A profile can also leave any of them as the phone has it. Headphones, Quiet and Loud profiles are ready to use on first launch.</li>
   <li>Bluetooth rules — connecting a paired device applies the profile you chose for it.</li>
   <li>Optional revert on disconnect, back to the profile you had before the device connected.</li>
   <li>Schedules — a profile between two times of day, every day, on weekdays or at weekends. When a schedule ends, it can go back to the profile you had before.</li>
-  <li>Adjust volume over other apps with Buttons, or open Panel for all four sliders and your profiles. From SoundPilot 0.5 you can also drag up and down with Slider.</li>
+  <li>Calendar trigger — choose a profile to use during meetings and other busy times on your own calendars. When that busy time ends, SoundPilot can switch back to the profile you had before.</li>
+  <li>Floating volume overlay — adjust volume over other apps with Buttons, drag up and down with Slider, or open Panel for all four sliders and your profiles. Choose from Standard, Large and Extra large sizes. Use × in Panel to turn off the overlay.</li>
   <li>Two quick-settings tiles — one steps through your profiles, the other turns the overlay on and off — and a home-screen widget for switching profiles.</li>
   <li>History shows why the sound changed; Status and Troubleshooting show whether SoundPilot can do its job on your phone, and what to fix if it can't.</li>
 </ul>
