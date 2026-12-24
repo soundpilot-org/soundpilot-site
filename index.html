@@ -6,6 +6,9 @@
 <title>SoundPilot — volume profiles that switch themselves</title>
 <meta name="description" content="SoundPilot is an Android app that applies your sound profile automatically when a Bluetooth device connects. No account or ads. Usage data is optional.">
 <link rel="canonical" href="https://soundpilot.dev/">
+<link rel="alternate" hreflang="en" href="https://soundpilot.dev/">
+<link rel="alternate" hreflang="ru" href="https://soundpilot.dev/ru/">
+<link rel="alternate" hreflang="x-default" href="https://soundpilot.dev/">
 <meta property="og:title" content="SoundPilot — volume profiles that switch themselves">
 <meta property="og:description" content="SoundPilot is an Android app that applies your sound profile automatically when a Bluetooth device connects. No account or ads. Usage data is optional.">
 <meta property="og:image" content="https://soundpilot.dev/social-graphic.png">
@@ -40,7 +43,9 @@
   }
   .play-link:hover { text-decoration: underline; }
   .play-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 .5rem; letter-spacing: -.02em; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .5rem; }
+  header a { padding: .5rem 0; }
+  h1 { font-size: 2.3rem; line-height: 1.15; margin: 0; letter-spacing: -.02em; }
   .tag { color: var(--muted); font-size: 1.1rem; margin: 0 0 2.75rem; }
   h2 { font-size: 1.15rem; margin: 2.75rem 0 .6rem; letter-spacing: -.005em; }
   ul { padding-left: 1.15rem; }
@@ -51,7 +56,10 @@
 <body>
 <div class="wrap">
 
-<h1>SoundPilot</h1>
+<header>
+  <h1>SoundPilot</h1>
+  <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
+</header>
 <p class="tag">Volume profiles that switch themselves.</p>
 
 <p>Set up a sound profile once — volume levels, ringer mode, Do&nbsp;Not&nbsp;Disturb — then attach it to a Bluetooth device. When your car stereo or headphones connect, SoundPilot applies the profile. When they disconnect, it can switch back to the profile you had before.</p>

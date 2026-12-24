@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoundPilot — кнопка громкости на экране и звуковые профили</title>
+<meta name="description" content="Кнопка громкости на экране Android. SoundPilot сам включает нужный профиль при подключении по Bluetooth. Без аккаунта и рекламы. Статистика — по желанию.">
+<link rel="canonical" href="https://soundpilot.dev/ru/">
+<link rel="alternate" hreflang="en" href="https://soundpilot.dev/">
+<link rel="alternate" hreflang="ru" href="https://soundpilot.dev/ru/">
+<link rel="alternate" hreflang="x-default" href="https://soundpilot.dev/">
+<meta property="og:title" content="SoundPilot — кнопка громкости на экране и звуковые профили">
+<meta property="og:description" content="Кнопка громкости на экране Android. SoundPilot сам включает нужный профиль при подключении по Bluetooth. Без аккаунта и рекламы. Статистика — по желанию.">
+<meta property="og:image" content="https://soundpilot.dev/social-graphic.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Логотип и название SoundPilot на тёмно-синем фоне">
+<meta property="og:url" content="https://soundpilot.dev/ru/">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #14181f; --muted: #5a6472;
+    --accent: #1b3a6b; --rule: #e3e7ec; --card: #f6f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1319; --fg: #e6eaf0; --muted: #99a3b2;
+      --accent: #8fb4e8; --rule: #242c38; --card: #161c25;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
+  a { color: var(--accent); }
+  .play-link {
+    display: inline-block; padding: .65rem 1.15rem; border-radius: .4rem;
+    background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none;
+  }
+  .play-link:hover { text-decoration: underline; }
+  .play-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .5rem; }
+  header a { padding: .5rem 0; }
+  h1 { font-size: 2.3rem; line-height: 1.15; margin: 0; letter-spacing: -.02em; }
+  .tag { color: var(--muted); font-size: 1.1rem; margin: 0 0 2.75rem; }
+  h2 { font-size: 1.15rem; margin: 2.75rem 0 .6rem; letter-spacing: -.005em; }
+  ul { padding-left: 1.15rem; }
+  li { margin: .45rem 0; }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>SoundPilot</h1>
+  <a href="/" lang="en" hreflang="en">English</a>
+</header>
+<p class="tag">Звуковые профили, которые включаются сами.</p>
+
+<p>Один раз настройте громкость, режим звонка и «Не&nbsp;беспокоить». Сохраните эти настройки в профиле и привяжите его к Bluetooth-устройству. Когда телефон подключится к магнитоле в машине или к наушникам, SoundPilot включит нужный профиль. При отключении он может вернуть прежний.</p>
+
+<p><a class="play-link" href="https://play.google.com/store/apps/details?id=dev.soundpilot">Скачать в Google Play</a></p>
+
+<h2>Что умеет SoundPilot</h2>
+<ul>
+  <li>В разделе «Профили» сохраняйте настройки под своими названиями. Задайте громкость мультимедиа, звонка, уведомлений и будильника, выберите режим звонка и настройте «Не&nbsp;беспокоить». Любую настройку можно оставить как есть. При первом запуске уже доступны три профиля — «Наушники», «Тихо» и «Громко».</li>
+  <li>В разделе «Триггеры» выберите профиль для сопряжённого Bluetooth-устройства. Когда оно подключится, SoundPilot применит этот профиль.</li>
+  <li>При отключении устройства SoundPilot может вернуть профиль, который действовал до подключения.</li>
+  <li>Настройте громкость по расписанию. Задайте время начала и окончания и выберите, когда применять профиль — каждый день, по будням или по выходным. В конце этого промежутка SoundPilot может вернуть прежний профиль.</li>
+  <li>Выберите профиль для встреч и других периодов занятости в ваших календарях. Когда вы снова будете свободны, SoundPilot может вернуть прежний профиль.</li>
+  <li>Плавающая панель громкости работает поверх других приложений. Выберите «Кнопки», чтобы менять громкость нажатиями, или «Ползунок», чтобы вести пальцем вверх и вниз. В режиме «Панель» под рукой все четыре ползунка громкости и ваши профили. На выбор три размера — «Обычный», «Крупный» и «Очень крупный». Чтобы выключить плавающую панель, нажмите × в режиме «Панель».</li>
+  <li>В быстрых настройках есть две плитки. Одна переключает профили по кругу, другая включает и выключает плавающую панель. Переключать профили можно и с виджета на главном экране.</li>
+  <li>«История» показывает, почему изменился звук. «Состояние» и «Диагностика» помогут понять, всё ли работает на вашем телефоне и что можно исправить.</li>
+</ul>
+
+<h2>Аккаунты, реклама и данные</h2>
+<p>В SoundPilot нет аккаунтов и рекламы. Android может сохранять резервные копии профилей в вашем аккаунте Google. SoundPilot автоматически отправляет отчёты о сбоях и ошибках на серверы Sentry в ЕС. Начиная с версии 0.5 в разделе «Настройки» можно включить опцию «Отправлять анонимную статистику». По умолчанию она выключена. <a href="/privacy.html" hreflang="en">Политика конфиденциальности (на английском)</a>.</p>
+
+<footer>
+  <a href="/privacy.html" hreflang="en">Политика конфиденциальности (на английском)</a> · <a href="mailto:privacy@soundpilot.dev">privacy@soundpilot.dev</a>
+</footer>
+
+</div>
+</body>
+</html>
